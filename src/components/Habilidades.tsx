@@ -1,9 +1,10 @@
 import '../css/habilidades.css';
+import { Titulo } from './Titulo';
 
 export const Habilidades = () => {
   return (
     <>
-      <div className='habilidades-titulo'>Habilidades/Ferramentas</div>
+      <Titulo titulo='Habilidades/Ferramentas' />
       <div className='habilidades'>
         {
           opcoes.map(({ src_imagem, titulo }) => {

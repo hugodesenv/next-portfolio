@@ -1,14 +1,3 @@
-.habilidades-titulo {
-  font-weight: bold;
-  letter-spacing: 2px;
-  font-family: Georgia, 'Times New Roman', Times, serif;
-  width: 100%;
-  padding: 2px;
-  border-top: 2px solid;
-  padding-top: 10px;
-  padding-bottom: 10px;
-}
-
 .habilidades {
   display: flex;
   gap: 10px;
