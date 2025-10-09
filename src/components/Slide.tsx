@@ -1,14 +1,26 @@
+import { ReactNode } from 'react';
 import '../css/projetos.css';
 import { Titulo } from './Titulo';
 
-export const Slide = () => {
+interface IProps {
+  data: {
+    id: string;
+    children: ReactNode;
+  }[]
+}
+
+export const Slide = (props: IProps) => {
   return (
     <>
       <Titulo titulo='Projetos pessoais' />
       <div className='scroll-container'>
-        <div className='scroll-page' id='scroll-page-1'>Página 1</div>
-        <div className='scroll-page' id='scroll-page-2'>Página 2</div>
-        <div className='scroll-page' id='scroll-page-3'>Página 3</div>
+        {
+          props.data.map(({ id, children }) => (
+            <div className='scroll-page' key={id} id={id}>
+              {children}
+            </div>
+          ))
+        }
       </div>
     </>
   )

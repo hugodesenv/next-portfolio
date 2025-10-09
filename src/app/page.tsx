@@ -3,8 +3,8 @@ import { Header } from "@/components/Header";
 import { LocalTrabalhado } from "@/components/LocalTrabalhado";
 import { Menu } from "@/components/Menu";
 import { Pagina } from "@/components/Pagina";
-import { Slide } from "@/components/Slide";
 import { Rodape } from "@/components/Rodape";
+import { SlidesProjetosGithub } from "@/components/SlideProjetosGithub";
 import { Sobre } from "@/components/Sobre";
 import { Spacer } from "@/components/Spacer";
 
@@ -19,7 +19,7 @@ export default function Home() {
         <Spacer tamanho={10} />
         <Habilidades />
         <Spacer tamanho={30} />
-        <Slide />
+        <SlidesProjetosGithub />
         <Spacer tamanho={30} />
         <LocalTrabalhado />
         <Spacer tamanho={30} />
