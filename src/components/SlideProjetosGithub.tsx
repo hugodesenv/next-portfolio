@@ -19,19 +19,20 @@ export const SlidesProjetosGithub = () => {
 
   const handleData = async (): Promise<IGithub[]> => {
     const projects = await fetchData();
-    return projects?.map(({ name, description, html_url }: any) => {
+    return projects?.map(({ name, description, html_url, language }: any) => {
       return {
         titulo: name,
         subtitulo: description,
-        link: html_url
+        link: html_url,
+        linguagem: language,
       }
     }) ?? [];
   }
 
-  const itensSlides = data.map(({ titulo, subtitulo, link }) => {
+  const itensSlides = data.map((props) => {
     return {
-      id: link,
-      children: <ProjetoGithub titulo={titulo} subtitulo={subtitulo} link={link} />
+      id: props.link,
+      children: <ProjetoGithub {...props} />
     }
   });
 
